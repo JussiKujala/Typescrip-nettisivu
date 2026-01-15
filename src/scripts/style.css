@@ -1,0 +1,12 @@
+.banner h2, .banner h1{
+  display:inline-block
+}
+
+.H2{
+  padding-left: 10%;
+}
+
+.topbarlink{
+  text-decoration: none;
+  color: black;
+}
